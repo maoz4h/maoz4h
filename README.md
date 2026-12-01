@@ -7,14 +7,7 @@ CTO and founder. I like building R&D from zero, and lately I build products wher
 **Now:**
 - **GenericBrain:** a team-knowledge platform. Agents answer from the team's docs and Drive, with evals and access rules.
 - **Zero Talent Songs:** an AI song business that runs mostly on its own.
-- **Brief:** my own AI operating layer. One context file every tool reads (projects, people, priorities, open decisions), and a headquarters Claude session that runs the rest:
-  - It runs project sessions in parallel and merges their PRs after tests and a security review.
-  - It runs daily routines: a job scout, inbox triage, a weekly newsletter.
-  - A Telegram bot sends a ring only when something needs me, plus a morning recap of what shipped and how to check it.
-  - Approvals for migrations, deploys and anything public stay with me.
-  - **Set up your own:** [brief-tools](https://github.com/maoz4h/brief-tools), a Claude Code plugin marketplace with a guided onboarding. It comes with tools you can add to Brief or use on their own:
-    - [worth-it](https://github.com/maoz4h/worth-it-skill): tells you if a reel or post is worth your time.
-    - [job-scout](https://github.com/maoz4h/job-scout-template): a daily job scout for senior tech roles in Israel.
+- **Brief:** my AI operating layer. A few files about me that every Claude chat and tool reads, and a main Claude session that runs project work in parallel, merges after tests and a security review, and runs daily tools. Approvals stay with me. Set up your own with **[brief-tools](https://github.com/maoz4h/brief-tools)**. Its tools also work on their own: [worth-it](https://github.com/maoz4h/worth-it-skill) (is this reel worth your time?) and [job-scout](https://github.com/maoz4h/job-scout-template) (a daily job scout).
 
 **Stack:** TypeScript, Next.js, Supabase, Vercel, LLMs, MCP, evals, C#/.NET and Azure.
 
