@@ -12,7 +12,7 @@ CTO and founder. I like building R&D from zero, and lately I build products wher
   - A main Claude session runs project work in parallel, merges after tests and a security review, and runs daily tools. Approvals stay with me.
   - Set up your own with **[brief-tools](https://github.com/maoz4h/brief-tools)**. Its tools also work on their own:
     - **[worth-it](https://github.com/maoz4h/worth-it-skill):** is this reel worth your time?
-    - **[job-scout](https://github.com/maoz4h/job-scout-template):** a daily job scout.
+    - **[job-scout](https://github.com/maoz4h/brief-tools/tree/main/plugins/job-scout):** a daily job scout.
     - **[events-scout](https://github.com/maoz4h/brief-tools/tree/main/plugins/events-scout):** events near home for the coming week.
     - **[newsletter](https://github.com/maoz4h/brief-tools/tree/main/plugins/newsletter):** a weekly newsletter picked from your Brief.
 
