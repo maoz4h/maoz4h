@@ -15,6 +15,7 @@ CTO and founder. I like building R&D from zero, and lately I build products wher
     - **[job-scout](https://github.com/maoz4h/brief-tools/tree/main/plugins/job-scout):** a daily job scout.
     - **[events-scout](https://github.com/maoz4h/brief-tools/tree/main/plugins/events-scout):** events near home for the coming week.
     - **[newsletter](https://github.com/maoz4h/brief-tools/tree/main/plugins/newsletter):** a weekly newsletter picked from your Brief.
+    - **[inbox-zero](https://github.com/maoz4h/brief-tools/tree/main/plugins/inbox-zero):** a twice-daily inbox and calendar adviser that only reads and recommends.
 
 **Stack:** TypeScript, Next.js, Supabase, Vercel, LLMs, MCP, evals, C#/.NET and Azure.
 
