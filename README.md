@@ -12,6 +12,7 @@ CTO and founder. I like building R&D from zero, and lately I build products wher
   - It runs daily routines: a job scout, inbox triage, a weekly newsletter.
   - A Telegram bot sends a ring only when something needs me, plus a morning recap of what shipped and how to check it.
   - Approvals for migrations, deploys and anything public stay with me.
+  - Anyone can set up their own: **[brief-tools](https://github.com/maoz4h/brief-tools)**, a Claude Code plugin marketplace with a guided onboarding.
 - **[worth-it](https://github.com/maoz4h/worth-it-skill):** a Claude Code plugin that tells you if a reel or post is worth your time.
 - **[job-scout template](https://github.com/maoz4h/job-scout-template):** a daily job scout for senior tech roles in Israel, built with Claude Code.
 
