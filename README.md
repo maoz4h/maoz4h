@@ -7,7 +7,12 @@ CTO and founder. I like building R&D from zero, and lately I build products wher
 **Now:**
 - **GenericBrain:** a team-knowledge platform. Agents answer from the team's docs and Drive, with evals and access rules.
 - **Zero Talent Songs:** an AI song business that runs mostly on its own.
-- **Brief:** my AI operating layer. A few files about me that every Claude chat and tool reads, and a main Claude session that runs project work in parallel, merges after tests and a security review, and runs daily tools. Approvals stay with me. Set up your own with **[brief-tools](https://github.com/maoz4h/brief-tools)**. Its tools also work on their own: [worth-it](https://github.com/maoz4h/worth-it-skill) (is this reel worth your time?) and [job-scout](https://github.com/maoz4h/job-scout-template) (a daily job scout).
+- **Brief:** my AI operating layer.
+  - A few files about me that every Claude chat and tool reads.
+  - A main Claude session runs project work in parallel, merges after tests and a security review, and runs daily tools. Approvals stay with me.
+  - Set up your own with **[brief-tools](https://github.com/maoz4h/brief-tools)**. Its tools also work on their own:
+    - **[worth-it](https://github.com/maoz4h/worth-it-skill):** is this reel worth your time?
+    - **[job-scout](https://github.com/maoz4h/job-scout-template):** a daily job scout.
 
 **Stack:** TypeScript, Next.js, Supabase, Vercel, LLMs, MCP, evals, C#/.NET and Azure.
 
